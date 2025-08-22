@@ -88,8 +88,8 @@ r_learning_project/
 ### セットアップ
 ```bash
 # 1. リポジトリのクローン
-git clone [repository-url]
-cd r_learning_project
+git clone https://github.com/mushipi/r_learning.git
+cd r_learning
 
 # 2. RStudioでプロジェクトを開く
 # RStudio → File → Open Project → r_learning_project.Rproj
