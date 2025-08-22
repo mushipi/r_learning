@@ -1,0 +1,77 @@
+# R言語学習プロジェクト用 .gitignore
+
+# R関連
+.Rproj.user/
+.Rdata
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# R temporary files
+*.Rout
+*.Rcheck/
+
+# データファイル（大容量の場合）
+# data/*.csv
+# ↑ 学習用データは小さいのでコミット対象
+
+# 出力ファイル
+outputs/*.png
+outputs/*.jpg
+outputs/*.pdf
+outputs/*.html
+outputs/cache/
+outputs/figure/
+
+# ログファイル
+*.log
+
+# OS関連
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+*.tmp
+*.swp
+*.swo
+*~
+
+# RStudio Connect
+rsconnect/
+
+# パッケージチェック
+*.tar.gz
+
+# 個人設定
+.vscode/
+.idea/
+
+# 一時ファイル
+temp/
+tmp/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# システムファイル
+.ssh/
+.env
+.env.local
+
+# 個人ノート（プライベート）
+private_notes/
+personal/
+
+# バックアップファイル
+backup/
+*.backup
+*.bak
+
+# 実行時生成ファイル
+Rplots.pdf

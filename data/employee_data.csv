@@ -1,0 +1,16 @@
+employee_id,name,department,salary,age,years_experience,education
+001,Tanaka Hiroshi,Sales,450000,28,3,University
+002,Sato Yuki,Sales,520000,32,8,University
+003,Yamada Kenji,Marketing,480000,29,5,University
+004,Suzuki Akiko,Sales,610000,35,12,Graduate
+005,Watanabe Mai,IT,580000,26,4,University
+006,Ito Takeshi,IT,680000,38,15,Graduate
+007,Nakamura Yui,HR,420000,24,2,University
+008,Kobayashi Ryo,Finance,550000,31,7,University
+009,Kato Misaki,Marketing,490000,27,4,University
+010,Yoshida Taro,IT,720000,40,18,Graduate
+011,Sasaki Emi,HR,380000,22,1,University
+012,Hayashi Jun,Finance,620000,34,10,Graduate
+013,Matsumoto Ai,Sales,470000,30,6,University
+014,Inoue Daisuke,IT,590000,28,5,Graduate
+015,Kimura Nana,Marketing,510000,33,9,University
